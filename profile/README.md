@@ -50,6 +50,31 @@ Truthlocks is actively being built and hardened for production use, with a focus
 - issuer onboarding and consumer verification experiences
 
 ---
+# Security Policy
+
+## Reporting a Vulnerability
+
+Truthlocks takes security seriously. If you discover a security vulnerability, we would appreciate it if you could report it to us privately.
+
+Please do **NOT** open a public issue on GitHub for security vulnerabilities.
+
+### How to Report
+
+Email us at **security@truthlocks.com**.
+
+We will acknowledge your report within 48 hours and provide a timeline for remediation based on the internal [Vulnerability Severity Rubric](docs/security/vuln-management/SEVERITY.md).
+
+## Responsible Disclosure
+
+For more information on our disclosure policy, safe harbor for researchers, and prohibited activities, please see our [Responsible Disclosure Policy](docs/security/vuln-management/DISCLOSURE.md).
+
+## Scope
+
+The scope of our security program is documented in [docs/security/threat-model/OVERVIEW.md](docs/security/threat-model/OVERVIEW.md) and periodically updated in [docs/security/pentest/SCOPE.md](docs/security/pentest/SCOPE.md).
+
+## Compliance & Privacy
+
+For information regarding our compliance certifications (SOC 2, etc.) and privacy practices, please visit our [Trust Center](https://www.truthlocks.com/trust).
 
 ## Repository access & legal notice (IMPORTANT)
 
