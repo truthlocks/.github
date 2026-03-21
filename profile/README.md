@@ -77,7 +77,7 @@ The scope of our security program is documented in [docs/security/threat-model/O
 For information regarding our compliance certifications (SOC 2, etc.) and privacy practices, please visit our [Trust Center](https://www.truthlocks.com/trust).
 
 ## Repository access & legal notice (IMPORTANT)
-[![Protected by Truthlocks](https://verify.truthlocks.com/badge/87dd31db-f52d-45c0-9440-f5018a5ecfbd)](https://verify.truthlocks.com/proof/87dd31db-f52d-45c0-9440-f5018a5ecfbd)
+
 ### Proprietary Source Code
 **All code in the Truthlocks repositories is proprietary and confidential.**
 
