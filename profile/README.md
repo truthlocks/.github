@@ -1,98 +1,30 @@
-<!--
-Truthlocks Organization Profile README
-File: profile/README.md (recommended)
-Docs: https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile
--->
-
 # Truthlocks
 
-**Truthlocks is a verification layer for the internet — making receipts, certificates, documents, and digital files instantly verifiable and tamper-evident.**
+Truthlocks helps developers and organisations issue and verify signed records, connect agent identities to action receipts, and inspect supporting evidence.
 
-When something is issued through Truthlocks, it gets a cryptographic proof that can be verified later (online or offline) without relying on “trust me” screenshots, edited PDFs, or guesswork.
+## Try it without an account
 
----
+[Run the signed-receipt walkthrough](https://github.com/truthlocks/maip/tree/c7cbb95/examples/developer-validation). With Node.js 18+, verify a synthetic receipt signature, change its action, corrupt its signature and try an unrelated key. The script makes no network requests and collects no telemetry.
 
-## What Truthlocks does
+This is a small first-party implementation example, not an independent audit or a production reliability benchmark. A signature does not prove that an action happened. Current authorisation, key revocation and transparency inclusion need separate checks.
 
-- **Issue tamper-evident proofs** for receipts, certificates, invoices, permits, and other important records
-- **Verify authenticity and integrity** — confirm who issued it and whether it has been modified
-- **Preserve privacy** — proofs can be verified without exposing the underlying document contents publicly
-- **Support real-world workflows** — B2C, B2B, B2G, and B2B2C verification use-cases
+## Build an integration
 
----
+- [MAIP integrations and examples](https://github.com/truthlocks/maip)
+- [Python SDK](https://github.com/truthlocks/sdk-python)
+- [Go SDK](https://github.com/truthlocks/sdk-go)
+- [API documentation](https://docs.truthlocks.com)
+- [Developer trial and feedback thread](https://github.com/truthlocks/maip/issues/1)
+- [Open Truthlocks](https://truthlocks.com/get-started?utm_source=github&utm_medium=organization_profile&utm_campaign=developer_validation_20261018)
 
-## Why this matters
+Use sandbox credentials and clearly labelled test records when trying hosted integrations. Website referral measurement is optional and consent-based. Never put credentials or private records in a public issue.
 
-The internet is full of **forged documents, edited screenshots, and fake receipts**.
+## Licences and evidence
 
-Truthlocks helps the world move from:
+Public repositories are governed by their own LICENSE files: for example, MAIP is Apache-2.0 and the Python SDK is MIT. Private platform source is separate. Read the specific repository's licence before reuse; there is no blanket prohibition on using the licensed public examples and SDKs.
 
-> **“Trust me.”**  
-to  
-> **“Verify it.”**
+[Public technical evidence](https://truthlocks.com/resources/evidence) describes tested scope and limitations. Publication does not establish external adoption, certification or full commercial readiness.
 
----
+## Security and privacy
 
-## Core ideas (simple version)
-
-- We create a unique cryptographic fingerprint of a file
-- An issuer signs that fingerprint to prove authenticity
-- Anyone can verify the proof later and detect tampering
-
----
-
-## Status
-
-Truthlocks is actively being built and hardened for production use, with a focus on:
-- multi-tenant security and isolation
-- role-based access control (RBAC)
-- audit trails and operational reliability
-- issuer onboarding and consumer verification experiences
-
----
-# Security Policy
-
-## Reporting a Vulnerability
-
-Truthlocks takes security seriously. If you discover a security vulnerability, we would appreciate it if you could report it to us privately.
-
-Please do **NOT** open a public issue on GitHub for security vulnerabilities.
-
-### How to Report
-
-Email us at **security@truthlocks.com**.
-
-We will acknowledge your report within 48 hours and provide a timeline for remediation based on the internal [Vulnerability Severity Rubric](docs/security/vuln-management/SEVERITY.md).
-
-## Responsible Disclosure
-
-For more information on our disclosure policy, safe harbor for researchers, and prohibited activities, please see our [Responsible Disclosure Policy](docs/security/vuln-management/DISCLOSURE.md).
-
-## Scope
-
-The scope of our security program is documented in [docs/security/threat-model/OVERVIEW.md](docs/security/threat-model/OVERVIEW.md) and periodically updated in [docs/security/pentest/SCOPE.md](docs/security/pentest/SCOPE.md).
-
-## Compliance & Privacy
-
-For information regarding our compliance certifications (SOC 2, etc.) and privacy practices, please visit our [Trust Center](https://www.truthlocks.com/trust).
-
-## Repository access & legal notice (IMPORTANT)
-
-### Proprietary Source Code
-**All code in the Truthlocks repositories is proprietary and confidential.**
-
-- **Do not copy, reuse, redistribute, or publish** any part of this codebase.
-- **Do not fork** this repository to a public location.
-- **Do not use** this repository (or any portion of it) to build competing or derivative products.
-
-Unless you have **explicit written permission** from Truthlocks, you are granted **no license** to use, modify, or distribute this software.
-
-> © Truthlocks. All rights reserved.
-
----
-
-## Contact
-
-For enterprise partnerships, integrations, or verification use-cases, reach out via the team channels associated with this organization.
-
----
+Report suspected vulnerabilities privately to security@truthlocks.com; do not publish secrets or exploit details in an issue. See [security information](https://truthlocks.com/security) and [privacy practices](https://truthlocks.com/legal/privacy). No SOC 2 or ISO 27001 certification is claimed here.
